@@ -1,26 +1,33 @@
-try {
-  const savedTheme = localStorage.getItem('theme');
-  if (savedTheme) {
-    document.body.setAttribute('data-theme', savedTheme);
+(function () {
+  var root = document.documentElement;
+  var btn = document.getElementById('darkModeToggle');
+
+  function current() { return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
+
+  function paint() {
+    if (!btn) return;
+    var dark = current() === 'dark';
+    btn.textContent = dark ? 'Light' : 'Dark';
+    btn.setAttribute('aria-pressed', String(dark));
+    btn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
   }
-} catch (e) { /* storage unavailable */ }
 
-const toggleButton = document.getElementById('darkModeToggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) { /* storage unavailable */ }
+      paint();
+    });
+  }
+  paint();
 
-if (toggleButton) {
-  toggleButton.checked = document.body.getAttribute('data-theme') === 'dark';
-  toggleButton.addEventListener('change', () => {
-    const next = toggleButton.checked ? 'dark' : 'light';
-    document.body.setAttribute('data-theme', next);
-    try { localStorage.setItem('theme', next); } catch (e) { /* ignore */ }
-  });
-}
-
-// Keep the "years of experience" figure current (career started July 2018).
-const years = document.getElementById('years');
-if (years) {
-  const start = new Date(2018, 6, 1);
-  const now = new Date();
-  const full = Math.floor((now - start) / (365.25 * 24 * 3600 * 1000));
-  years.textContent = full + '+';
-}
+  // Keep "years of experience" current (career began July 2018).
+  var years = document.getElementById('years');
+  if (years) {
+    var full = Math.floor((new Date() - new Date(2018, 6, 1)) / (365.25 * 24 * 3600 * 1000));
+    years.textContent = full + '+';
+  }
+  var yr = document.getElementById('year');
+  if (yr) yr.textContent = new Date().getFullYear();
+})();
