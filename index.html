@@ -7,21 +7,23 @@
   <meta name="description" content="Raghuvardhan Karanam is a Senior Software Engineer and certified professional scrum master with 8+ years of experience in .NET, Angular and SQL.">
   <meta name="author" content="Raghuvardhan Karanam">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f4efe6">
+  <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121412" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://raghuvardhan.github.io/">
   <link rel="icon" href="assets/images/favicon.png" type="image/png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Raghuvardhan Karanam – Senior Software Engineer">
-  <meta property="og:description" content="Full Stack Developer and certified professional scrum master. .NET, Angular, SQL.">
+  <meta property="og:description" content="Full stack developer and certified professional scrum master. .NET, Angular, SQL.">
   <meta property="og:url" content="https://raghuvardhan.github.io/">
   <meta property="og:image" content="https://raghuvardhan.github.io/assets/images/raghu.png">
   <script>
-    // Set the theme before first paint so there is no flash.
     (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
       try {
         var t = localStorage.getItem('theme');
         if (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
-        if (t) document.documentElement.setAttribute('data-theme', t);
+        if (t) d.setAttribute('data-theme', t);
       } catch (e) {}
     })();
   </script>
@@ -45,177 +47,249 @@
   </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24H16.17l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25H8.08l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+</svg>
+
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="/">Raghuvardhan Karanam</a>
-    <nav aria-label="Main">
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="/" aria-label="Raghuvardhan Karanam, home">
+      <span class="logo-mark">RK</span><span class="logo-name">Raghuvardhan Karanam</span>
+    </a>
+    <nav class="nav" aria-label="Main">
       <ul>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="/blog.html">Writing</a></li>
+        <li><a href="/blog.html">Blog</a></li>
       </ul>
-      <button class="theme-toggle" id="darkModeToggle" type="button">Dark</button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+        <svg class="icon moon"><use href="#i-moon"/></svg>
+        <svg class="icon sun"><use href="#i-sun"/></svg>
+      </button>
     </nav>
   </div>
 </header>
 
 <main id="main">
   <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="photo">
-        <img src="assets/images/raghu.png" alt="Portrait of Raghuvardhan Karanam" width="250" height="310">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="status"><span class="dot"></span>Senior Software Engineer at Insightsoftware</span>
+          <h1>Raghuvardhan Karanam</h1>
+          <p class="role">Full stack engineer · <strong>.NET</strong>, <strong>Angular</strong> &amp; <strong>SQL</strong></p>
+          <p class="lede">
+            I build reliable web APIs and the Angular front ends that sit on top of them. I'm also a
+            <a href="https://www.credly.com/badges/ab0377ee-3093-49c1-a847-b0eab017a52e" target="_blank" rel="noopener">certified professional scrum master</a>,
+            and I write about what I learn on Medium.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:karanamraghuvardhan12@gmail.com">
+              <svg class="icon"><use href="#i-mail"/></svg>Get in touch
+            </a>
+            <a class="btn" href="/assets/pdf/Resume.pdf">
+              <svg class="icon"><use href="#i-file"/></svg>Résumé
+            </a>
+            <div class="social">
+              <a href="https://github.com/raghuvardhan" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+              <a href="https://www.linkedin.com/in/raghuvardhan-karanam/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="portrait">
+          <img src="assets/images/raghu.png" alt="Portrait of Raghuvardhan Karanam" width="400" height="400">
+        </div>
       </div>
-      <div class="intro">
-        <p class="eyebrow">Senior Software Engineer</p>
-        <h1>Raghuvardhan Karanam</h1>
-        <p class="lede">
-          I'm a full stack developer and
-          <a href="https://www.credly.com/badges/ab0377ee-3093-49c1-a847-b0eab017a52e" target="_blank" rel="noopener">certified professional scrum master</a>
-          with <span id="years">8+</span> years of experience in .NET, Angular and databases.
-          I build web solutions, and I write about what I learn on Medium.
-        </p>
-        <ul class="hero-links">
-          <li><a href="mailto:karanamraghuvardhan12@gmail.com">Email me</a></li>
-          <li><a href="/assets/pdf/Resume.pdf">Résumé</a></li>
-          <li><a href="https://www.linkedin.com/in/raghuvardhan-karanam/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/raghuvardhan" target="_blank" rel="noopener">GitHub</a></li>
-        </ul>
+
+      <div class="stats reveal">
+        <div class="stat"><b><span id="years">8+</span></b><span>Years building software</span></div>
+        <div class="stat"><b>43%</b><span>Sprint performance gain</span></div>
+        <div class="stat"><b>10</b><span>Engineers led as Scrum Master</span></div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="experience">
-    <div class="wrap section-grid">
-      <h2>Experience</h2>
-      <div>
-        <article class="job">
-          <div class="job-head">
-            <h3>Senior Software Engineer</h3>
-            <span class="job-date">Jan 2022 – Present</span>
-          </div>
-          <p class="job-company">Insightsoftware</p>
-          <ul>
-            <li>Built and deployed REST-based Web APIs using C#, .Net and SQL Server, improving data integration and reducing latency by 25%.</li>
-            <li>Led development of a cross-product data-sharing system using gRPC and Azure OAuth.</li>
-            <li>Guided a 10-member team as Scrum Master, improving sprint performance by 43% with Azure DevOps CI/CD pipelines.</li>
-            <li>Migrated from Silverlight to HTML5 with Angular, moving over 90% of users across within a critical deadline.</li>
-          </ul>
-        </article>
-        <article class="job">
-          <div class="job-head">
-            <h3>Senior Software Engineer</h3>
-            <span class="job-date">July 2018 – Jan 2022</span>
-          </div>
-          <p class="job-company">Accolite Digital</p>
-          <ul>
-            <li>Optimized SQL queries, improving data retrieval speed by 20%.</li>
-            <li>Designed and integrated 20 SQL data plugins, cutting ERP implementation time from days to minutes.</li>
-            <li>Coordinated project maintenance using Salesforce and Jira, resolving 100+ bugs in 6 months.</li>
-            <li>Built and integrated 10 report generation features into a desktop application using C# and .Net Framework with SQL Server.</li>
-            <li>Performed root cause analysis and gave feedback on product issues within SLA timeframes.</li>
-          </ul>
-        </article>
+  <section class="section alt" id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">01 · Experience</p>
+        <h2>Where I've worked</h2>
       </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <article class="card job">
+            <div class="job-head">
+              <h3>Senior Software Engineer · <span class="company">Insightsoftware</span></h3>
+              <span class="date">Jan 2022 — Present</span>
+            </div>
+            <ul>
+              <li>Built and deployed REST-based Web APIs in C#, .NET and SQL Server, <strong>reducing latency by 25%</strong>.</li>
+              <li>Led a cross-product data-sharing system using gRPC and Azure OAuth.</li>
+              <li>Guided a 10-member team as Scrum Master, <strong>improving sprint performance by 43%</strong> with Azure DevOps CI/CD.</li>
+              <li>Migrated from Silverlight to HTML5 with Angular, moving <strong>90%+ of users</strong> across within a critical deadline.</li>
+            </ul>
+            <div class="tags"><span class="tag">C#</span><span class="tag">.NET</span><span class="tag">gRPC</span><span class="tag">Azure</span><span class="tag">Angular</span><span class="tag">SQL Server</span></div>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="card job">
+            <div class="job-head">
+              <h3>Senior Software Engineer · <span class="company">Accolite Digital</span></h3>
+              <span class="date">Jul 2018 — Jan 2022</span>
+            </div>
+            <ul>
+              <li>Optimized SQL queries, <strong>improving data retrieval speed by 20%</strong>.</li>
+              <li>Designed 20 SQL data plugins, <strong>cutting ERP implementation from days to minutes</strong>.</li>
+              <li>Coordinated maintenance with Salesforce and Jira, <strong>resolving 100+ bugs in 6 months</strong>.</li>
+              <li>Shipped 10 report-generation features in a C# / .NET Framework desktop app backed by SQL Server.</li>
+              <li>Ran root cause analysis and product feedback within SLA timeframes.</li>
+            </ul>
+            <div class="tags"><span class="tag">C#</span><span class="tag">.NET Framework</span><span class="tag">SQL Server</span><span class="tag">Jira</span></div>
+          </article>
+        </li>
+      </ol>
     </div>
   </section>
 
   <section class="section" id="skills">
-    <div class="wrap section-grid">
-      <h2>Skills</h2>
-      <dl class="skills">
-        <div class="skill-row"><dt>Backend</dt><dd>C#, .NET, ASP.NET, Entity Framework, REST APIs, WebSockets</dd></div>
-        <div class="skill-row"><dt>Frontend</dt><dd>Angular, TypeScript, JavaScript, HTML, CSS, SCSS</dd></div>
-        <div class="skill-row"><dt>Database</dt><dd>SQL Server</dd></div>
-        <div class="skill-row"><dt>Process &amp; tooling</dt><dd>Agile development, Azure DevOps, Git, CI/CD, Snyk, Swagger</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="section" id="projects">
-    <div class="wrap section-grid">
-      <h2>Projects</h2>
-      <ul class="entries">
-        <li class="entry">
-          <img src="assets/images/scrum-master-practice-test.jpeg" alt="" width="112" height="84" loading="lazy">
-          <div>
-            <h3><a href="https://raghukaranam2.gumroad.com/l/scrum-master-practice-tests" target="_blank" rel="noopener">Scrum Master Review</a></h3>
-            <p>Practice tests and a review guide for the Scrum Master certification.</p>
-            <p class="where">Gumroad</p>
-          </div>
-        </li>
-        <li class="entry">
-          <img src="assets/images/reastaurant.png" alt="" width="112" height="84" loading="lazy">
-          <div>
-            <h3><a href="https://github.com/raghuvardhan/restaurant" target="_blank" rel="noopener">Feastmaster</a></h3>
-            <p>A restaurant website with a menu page.</p>
-            <p class="where">Source on GitHub</p>
-          </div>
-        </li>
-        <li class="entry">
-          <img src="assets/images/weather.png" alt="" width="112" height="84" loading="lazy">
-          <div>
-            <h3><a href="https://github.com/raghuvardhan/weather" target="_blank" rel="noopener">Weather</a></h3>
-            <p>A weather app built with Angular.</p>
-            <p class="where">Source on GitHub</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="section" id="blog">
-    <div class="wrap section-grid">
-      <h2>Writing</h2>
-      <div>
-        <ul class="entries">
-          <li class="entry">
-            <img src="assets/images/PromiseObservable.png" alt="" width="112" height="84" loading="lazy">
-            <div>
-              <h3><a href="https://medium.com/@raghuvardhankaranam/promise-vs-observable-40652d51186f" target="_blank" rel="noopener">Promise vs Observable</a></h3>
-              <p class="where">Medium · JavaScript, RxJS</p>
-            </div>
-          </li>
-          <li class="entry">
-            <img src="assets/images/dependencyInjection.jpg" alt="" width="112" height="84" loading="lazy">
-            <div>
-              <h3><a href="https://medium.com/@raghuvardhankaranam/dependency-injection-in-angular-6a8cea012ee3" target="_blank" rel="noopener">Dependency injection in Angular</a></h3>
-              <p class="where">Medium · Angular</p>
-            </div>
-          </li>
-          <li class="entry">
-            <img src="assets/images/tap_map.jpg" alt="" width="112" height="84" loading="lazy">
-            <div>
-              <h3><a href="https://medium.com/@raghuvardhankaranam/tap-map-and-switchmap-10cc79006b4a" target="_blank" rel="noopener">Tap, map and Switchmap</a></h3>
-              <p class="where">Medium · RxJS</p>
-            </div>
-          </li>
-        </ul>
-        <p class="more"><a href="/blog.html">All writing →</a></p>
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">02 · Skills</p>
+        <h2>What I work with</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="card skill-card reveal">
+          <h3><span class="badge">{}</span>Backend</h3>
+          <ul class="chips"><li>C#</li><li>.NET</li><li>ASP.NET</li><li>Entity Framework</li><li>REST APIs</li><li>WebSockets</li></ul>
+        </div>
+        <div class="card skill-card reveal">
+          <h3><span class="badge">&lt;/&gt;</span>Frontend</h3>
+          <ul class="chips"><li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>SCSS</li></ul>
+        </div>
+        <div class="card skill-card reveal">
+          <h3><span class="badge">db</span>Data</h3>
+          <ul class="chips"><li>SQL Server</li><li>Query optimization</li></ul>
+        </div>
+        <div class="card skill-card reveal">
+          <h3><span class="badge">⟳</span>Delivery &amp; process</h3>
+          <ul class="chips"><li>Agile / Scrum</li><li>Azure DevOps</li><li>CI/CD</li><li>Git</li><li>Snyk</li><li>Swagger</li></ul>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="contact">
-    <div class="wrap section-grid">
-      <h2>Contact</h2>
-      <ul class="contact-lines">
-        <li><span class="k">Email</span><a href="mailto:karanamraghuvardhan12@gmail.com">karanamraghuvardhan12@gmail.com</a></li>
-        <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/raghuvardhan-karanam/" target="_blank" rel="noopener">raghuvardhan-karanam</a></li>
-        <li><span class="k">GitHub</span><a href="https://github.com/raghuvardhan" target="_blank" rel="noopener">raghuvardhan</a></li>
-        <li><span class="k">Medium</span><a href="https://medium.com/@raghuvardhankaranam" target="_blank" rel="noopener">@raghuvardhankaranam</a></li>
-        <li><span class="k">X / Twitter</span><a href="https://twitter.com/urstruly_raghu" target="_blank" rel="noopener">@urstruly_raghu</a></li>
-      </ul>
+  <section class="section alt" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">03 · Projects</p>
+        <h2>Things I've built</h2>
+      </div>
+      <div class="grid-3">
+        <a class="card work reveal" href="https://raghukaranam2.gumroad.com/l/scrum-master-practice-tests" target="_blank" rel="noopener">
+          <div class="thumb"><img src="assets/images/scrum-master-practice-test.jpeg" alt="" loading="lazy" width="600" height="600"></div>
+          <div class="body">
+            <span class="kicker">Gumroad</span>
+            <h3>Scrum Master Review</h3>
+            <p>Practice tests and a review guide for the Scrum Master certification.</p>
+            <span class="more">View product <svg class="icon arrow"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="card work reveal" href="https://github.com/raghuvardhan/restaurant" target="_blank" rel="noopener">
+          <div class="thumb"><img src="assets/images/reastaurant.png" alt="" loading="lazy" width="1878" height="974"></div>
+          <div class="body">
+            <span class="kicker">GitHub</span>
+            <h3>Feastmaster</h3>
+            <p>A restaurant website with a menu page.</p>
+            <span class="more">View source <svg class="icon arrow"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="card work reveal" href="https://github.com/raghuvardhan/weather" target="_blank" rel="noopener">
+          <div class="thumb"><img src="assets/images/weather.png" alt="" loading="lazy" width="982" height="500"></div>
+          <div class="body">
+            <span class="kicker">GitHub · Angular</span>
+            <h3>Weather</h3>
+            <p>A weather app built with Angular.</p>
+            <span class="more">View source <svg class="icon arrow"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="blog">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">04 · Writing</p>
+        <h2>From the blog</h2>
+        <p>Notes on Angular, RxJS and JavaScript, published on Medium.</p>
+      </div>
+      <div class="grid-3">
+        <a class="card work reveal" href="https://medium.com/@raghuvardhankaranam/promise-vs-observable-40652d51186f" target="_blank" rel="noopener">
+          <div class="thumb"><img src="assets/images/PromiseObservable.png" alt="" loading="lazy" width="610" height="356"></div>
+          <div class="body">
+            <span class="kicker">JavaScript · RxJS</span>
+            <h3>Promise vs Observable</h3>
+            <span class="more">Read on Medium <svg class="icon arrow"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="card work reveal" href="https://medium.com/@raghuvardhankaranam/dependency-injection-in-angular-6a8cea012ee3" target="_blank" rel="noopener">
+          <div class="thumb"><img src="assets/images/dependencyInjection.jpg" alt="" loading="lazy" width="630" height="502"></div>
+          <div class="body">
+            <span class="kicker">Angular</span>
+            <h3>Dependency injection in Angular</h3>
+            <span class="more">Read on Medium <svg class="icon arrow"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="card work reveal" href="https://medium.com/@raghuvardhankaranam/tap-map-and-switchmap-10cc79006b4a" target="_blank" rel="noopener">
+          <div class="thumb"><img src="assets/images/tap_map.jpg" alt="" loading="lazy" width="720" height="266"></div>
+          <div class="body">
+            <span class="kicker">RxJS</span>
+            <h3>Tap, map and switchMap</h3>
+            <span class="more">Read on Medium <svg class="icon arrow"><use href="#i-arrow"/></svg></span>
+          </div>
+        </a>
+      </div>
+      <div class="section-foot reveal">
+        <a class="btn" href="/blog.html">All posts <svg class="icon arrow"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" style="padding-top:0">
+    <div class="container">
+      <div class="card contact-card reveal">
+        <p class="eyebrow">05 · Contact</p>
+        <h2>Let's build something together</h2>
+        <p>I'm happy to talk about roles, projects or anything .NET and Angular. The quickest way to reach me is email.</p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:karanamraghuvardhan12@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>Email me</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/raghuvardhan-karanam/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        </div>
+        <p class="email"><a href="mailto:karanamraghuvardhan12@gmail.com">karanamraghuvardhan12@gmail.com</a></p>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
+  <div class="container footer-inner">
     <span>© <span id="year">2026</span> Raghuvardhan Karanam</span>
-    <a href="#">Back to top ↑</a>
+    <div class="social">
+      <a href="https://github.com/raghuvardhan" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+      <a href="https://www.linkedin.com/in/raghuvardhan-karanam/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+      <a href="https://twitter.com/urstruly_raghu" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg class="icon"><use href="#i-x"/></svg></a>
+      <a href="mailto:karanamraghuvardhan12@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a>
+    </div>
   </div>
 </footer>
 <script src="main.js"></script>
